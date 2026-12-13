@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --delosha-cream: #faf3e8;
+  --delosha-ivory: #fffdf9;
+  --delosha-caramel: #c8833d;
+  --delosha-caramel-dark: #a96928;
+  --delosha-choco: #42200e;
+  --delosha-choco-muted: #7a5741;
+  --delosha-gold: #d4a153;
+  --delosha-border: #eadbc8;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: "Vazirmatn", Tahoma, system-ui, -apple-system, sans-serif;
+    background-color: var(--delosha-cream);
+    color: var(--delosha-choco);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--delosha-cream);
+    color: var(--delosha-choco);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-brand-serif {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth horizontal category strip without heavy scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

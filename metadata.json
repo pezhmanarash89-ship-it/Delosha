@@ -1,0 +1,6 @@
+{
+  "name": "DELOSHA | دلوشا — هنر شیرین لحظه‌ها",
+  "description": "فروشگاه آنلاین کیک، چیزکیک و دسرهای خانگی دلوشا (زنجان) با فرآیند تایید سفارش توسط مدیر، سفارش کیک اختصاصی، پنل مدیریت فروشگاه و کد منبع کامل اندروید (Kotlin / Jetpack Compose).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
